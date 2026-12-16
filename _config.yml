@@ -364,7 +364,10 @@ scholar:
   details_link: Details
 
   query: "@*"
-  group_by: year
+  # Group and sort by first public release, independently of the citation year.
+  sort_by: pubdate
+  order: descending
+  group_by: pubyear
   group_order: descending
 
 # Display different badges withs stats for your publications
@@ -399,6 +402,8 @@ filtered_bibtex_keywords:
     pmid,
     poster,
     preview,
+    pubdate,
+    pubyear,
     selected,
     slides,
     supp,

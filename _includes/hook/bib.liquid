@@ -1,0 +1,4 @@
+{% if entry.pubdate %}
+  {% assign entrymonth = '' %}
+  {% assign entryyear = entry.pubdate | date: '%b %-d, %Y' %}
+{% endif %}
