@@ -5,6 +5,7 @@
     jeong2026sctell: "Mobile DNA",
     jeong2026scmild: "iScience",
     oh2026glomerularproteome: "JASN",
+    kim2026craniopharyngioma: "Neurooncol. Adv.",
     kim2026scunify: "bioRxiv",
     han2026persister: "bioRxiv",
     jeong2025scdstl: "RECOMB",
