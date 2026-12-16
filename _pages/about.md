@@ -59,7 +59,16 @@ latest_posts:
     margin-top: 1.6rem;
   }
 
+  .post-header .post-title {
+    word-break: keep-all;
+    overflow-wrap: normal;
+  }
+
   @media (max-width: 575.98px) {
+    .post-header .post-title {
+      font-size: clamp(32px, 10vw, 50px);
+    }
+
     .post article > .clearfix > .profile {
       float: none;
       margin: 0 auto 1.25rem;
@@ -68,8 +77,6 @@ latest_posts:
     }
   }
 </style>
-
-<div data-lang="en" markdown="1">
 
 I develop machine learning methods for single-cell and clinical omics data. My work includes both algorithm development and collaborative translational studies.
 
@@ -88,27 +95,3 @@ I develop machine learning methods for single-cell and clinical omics data. My w
     </div>
   </div>
 </section>
-
-</div>
-
-<div data-lang="ko" lang="ko" markdown="1">
-
-단일세포 및 임상 오믹스 데이터를 분석하는 머신러닝 방법을 개발합니다. 알고리즘 개발과 중개의학 공동연구를 함께 수행해 왔습니다.
-
-<section class="research-focus" aria-labelledby="research-focus-ko">
-  <h2 id="research-focus-ko">연구 분야</h2>
-  <div class="research-axes">
-    <div class="research-axis">
-      <h3>방법론 연구</h3>
-      <p class="research-projects">CCI-GSVA · scMILD · scTELL · scDSTL</p>
-      <p>샘플 수준 세포 간 상호작용 점수화, 약지도 세포 하위집단 탐색, 조절유전체 분석, 파운데이션 모델 적응</p>
-    </div>
-    <div class="research-axis">
-      <h3>중개의학 연구</h3>
-      <p class="research-projects">신장질환 단백체 · 유방암 유전체 · 범암 멀티오믹스</p>
-      <p>임상 코호트의 단백체, 유전체, 멀티오믹스 분석</p>
-    </div>
-  </div>
-</section>
-
-</div>

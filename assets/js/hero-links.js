@@ -63,10 +63,7 @@
   function buildMobileAffiliation() {
     const affiliation = document.createElement("p");
     affiliation.className = "hero-affiliation";
-    affiliation.innerHTML = [
-      '<span data-lang="en">Seoul National University · Seoul, Republic of Korea</span>',
-      '<span data-lang="ko" lang="ko">서울대학교 · 서울, 대한민국</span>',
-    ].join("");
+    affiliation.textContent = "Seoul National University · Seoul, Republic of Korea";
     return affiliation;
   }
 

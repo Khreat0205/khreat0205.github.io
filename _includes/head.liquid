@@ -99,13 +99,7 @@
 {% endif %}
 <script defer src="{{ '/assets/js/publication-tags.js' | relative_url | bust_file_cache }}"></script>
 <script defer src="{{ '/assets/js/hero-links.js' | relative_url | bust_file_cache }}"></script>
-<script defer src="{{ '/assets/js/language-toggle.js' | relative_url | bust_file_cache }}"></script>
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
-{% if page.url == '/' or page.url == '/kor/' %}
-  <link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
-  <link rel="alternate" hreflang="ko" href="{{ '/kor/' | absolute_url }}">
-  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
-{% endif %}
 
 {% if site.enable_darkmode %}
   <!-- Dark Mode -->

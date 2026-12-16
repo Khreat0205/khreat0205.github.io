@@ -84,7 +84,7 @@
     link.target = "_blank";
     link.rel = "external nofollow noopener";
     link.textContent = title.textContent.trim();
-    link.setAttribute("aria-label", `${link.textContent} 논문 링크 열기`);
+    link.setAttribute("aria-label", `Open publication: ${link.textContent}`);
 
     title.textContent = "";
     title.appendChild(link);
