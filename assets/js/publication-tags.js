@@ -40,10 +40,7 @@
   function extractKeywords(bibtex) {
     const match = bibtex.match(/(?:keywords|tags)\s*=\s*\{([^}]*)\}/i);
     if (!match) return [];
-    return match[1]
-      .split(/[,;]+/)
-      .map(normalizeTag)
-      .filter(Boolean);
+    return match[1].split(/[,;]+/).map(normalizeTag).filter(Boolean);
   }
 
   function buildTagList(tags) {

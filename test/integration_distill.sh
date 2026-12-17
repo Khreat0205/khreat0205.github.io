@@ -11,6 +11,8 @@ cleanup() {
 trap cleanup EXIT
 
 cat >"${tmp_override}" <<'YAML'
+# The public site excludes the sample posts used by this test.
+include: [_pages, _posts/]
 giscus:
   repo: alshedivat/al-folio
   repo_id: R_kgDOExample

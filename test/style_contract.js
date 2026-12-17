@@ -61,7 +61,15 @@ if (/gem 'al_math',\s*:git =>/.test(gemfile)) {
   failures.push("`Gemfile` must not use git-branch pin for `al_math`; use released gem version.");
 }
 
-for (const forbiddenPath of ["_includes", "_layouts", "_sass", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
+// The profile has a reviewed head override and a site-specific bibliography hook.
+const siteIncludes = new Set(["head.liquid", "hook/bib.liquid"]);
+for (const file of fs.readdirSync("_includes", { recursive: true, withFileTypes: true })) {
+  if (file.isDirectory()) continue;
+  const relative = path.relative("_includes", path.join(file.parentPath, file.name));
+  if (!siteIncludes.has(relative)) failures.push(`Unexpected local include: _includes/${relative}`);
+}
+
+for (const forbiddenPath of ["_layouts", "_sass", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
   if (exists(forbiddenPath)) {
     failures.push(`Starter must not own core component path \`${forbiddenPath}\`; move ownership to the corresponding gem.`);
   }
